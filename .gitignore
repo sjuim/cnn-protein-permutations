@@ -1,0 +1,5 @@
+/figures/**
+/data/**
+/00_preprocessing/02_*/input/**
+/00_preprocessing/03_*/input/**
+/00_preprocessing/04_*/input/**
